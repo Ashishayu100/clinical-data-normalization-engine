@@ -1,0 +1,82 @@
+DISCHARGE SUMMARY
+
+Hospital Name: City General Hospital
+Patient Name: Rajesh Kumar
+Patient ID: MRN-2024-7845
+Age: 58 years    Gender: Male
+Date of Admission: 15/01/2024
+Date of Discharge: 22/01/2024
+Attending Physician: Dr. Priya Sharma
+
+CHIEF COMPLAINT:
+Chest pain and shortness of breath for 2 days
+
+HISTORY OF PRESENT ILLNESS:
+58-year-old male presented with acute onset chest pain radiating to the left arm, associated with dyspnea and diaphoresis. Patient has a history of Type 2 Diabetes Mellitus and Hypertension for the past 10 years. He is a known smoker with 20 pack-year history.
+
+PAST MEDICAL HISTORY:
+- Type 2 Diabetes Mellitus (10 years)
+- Essential Hypertension (10 years)
+- Dyslipidemia (5 years)
+
+DIAGNOSIS:
+1. I21.9 - Acute Myocardial Infarction, unspecified
+2. I10 - Essential Hypertension
+3. E11.9 - Type 2 Diabetes Mellitus without complications
+4. E78.5 - Dyslipidemia
+
+PROCEDURES:
+1. 93306 - Coronary angiography performed on 16/01/2024
+2. Percutaneous coronary intervention (PCI) with drug-eluting stent placement on 17/01/2024
+3. 93306 - Echocardiography on 18/01/2024
+
+MEDICATIONS:
+1. Aspirin 150 mg once daily
+2. Clopidogrel 75 mg once daily
+3. Atorvastatin 40 mg once daily
+4. Metoprolol 50 mg twice daily
+5. Metformin 500 mg twice daily
+6. Ramipril 5 mg once daily
+7. Pantoprazole 40 mg once daily
+
+LAB RESULTS:
+Hemoglobin: 13.2 g/dl
+WBC: 11500 /cumm
+Platelet: 2.5 lakhs/cumm
+Creatinine: 1.1 mg/dl
+Blood Glucose (Fasting): 186 mg/dl
+SGOT: 42 U/L
+SGPT: 38 U/L
+Troponin I: 4.8 ng/ml
+Total Cholesterol: 245 mg/dl
+Sodium: 138 meq/l
+Potassium: 4.2 meq/l
+
+HOSPITAL COURSE:
+Patient was admitted and managed with dual antiplatelet therapy, anticoagulation with heparin, and pain management with IV morphine. Coronary angiography revealed 90% stenosis of LAD artery. PCI with drug-eluting stent was performed successfully. Post-procedure course was uneventful. Patient was monitored in CCU for 48 hours and then shifted to ward. Echocardiography showed LVEF of 45% with regional wall motion abnormality.
+
+DISCHARGE INSTRUCTIONS:
+1. Follow up with cardiology in 2 weeks
+2. Continue all medications as prescribed
+3. Dietary modification - low salt, low fat diet
+4. Blood sugar monitoring daily
+5. Cardiac rehabilitation to begin in 4 weeks
+6. Avoid strenuous activity for 6 weeks
+
+BILLING SUMMARY:
+Claim Number: CLM-2024-98765
+
+Room Charges (7 days)                  5,000.00    35,000.00
+Coronary Angiography                              45,000.00
+PCI with Stent Placement                         185,000.00
+Echocardiography                                   8,000.00
+ICU/CCU Charges (2 days)              15,000.00    30,000.00
+Laboratory Investigations                          12,500.00
+Medications                                        18,200.00
+Nursing Charges                                     7,500.00
+Consultation Charges                                5,000.00
+
+Total Charges: Rs. 346,200.00
+Insurance Covered: Rs. 280,000.00
+Patient Responsibility: Rs. 66,200.00
+Bill Date: 22/01/2024

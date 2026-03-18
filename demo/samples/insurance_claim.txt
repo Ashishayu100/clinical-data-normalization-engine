@@ -1,0 +1,67 @@
+INSURANCE CLAIM FORM (CMS-1500 EQUIVALENT)
+
+CLAIM INFORMATION:
+Claim Number: CLM-2024-44210
+Date of Service: 05/03/2024 - 08/03/2024
+Claim Type: Institutional
+Priority: Standard
+
+PATIENT INFORMATION:
+Patient Name: Vikram Singh Rathore
+Patient ID: UHID-88923
+Date of Birth: 12/05/1970
+Age: 53 years     Gender: Male
+Insurance ID: POLICY-NIC-445566
+Insurance Provider: National Insurance Company Ltd.
+TPA: Medi Assist Healthcare Services
+Group Number: GRP-CORP-2240
+
+PROVIDER INFORMATION:
+Hospital: Sunshine Multispecialty Hospital
+Provider ID: HOSP-SUN-001
+Attending Physician: Dr. Kavita Reddy
+NPI Equivalent: DOC-KR-5567
+
+DIAGNOSIS CODES (ICD-10):
+Primary: K80.20 - Calculus of gallbladder without obstruction
+Secondary: K81.0 - Acute cholecystitis
+Secondary: E11.65 - Type 2 diabetes mellitus with hyperglycemia
+Secondary: I10 - Essential hypertension
+
+PROCEDURE CODES (CPT):
+1. 47562 - Laparoscopic cholecystectomy
+2. 76856 - Pelvic/abdominal ultrasound
+3. 80053 - Comprehensive metabolic panel
+4. 85025 - Complete blood count with differential
+5. 93000 - Electrocardiogram (ECG)
+
+PRE-AUTHORIZATION:
+Pre-Auth Number: PA-2024-78901
+Status: Approved
+Approved Amount: Rs. 150,000.00
+
+BILLING DETAILS:
+Room Charges (3 days @ 4,000/day)                 12,000.00
+Operation Theatre Charges                          35,000.00
+Laparoscopic Cholecystectomy                       85,000.00
+Surgeon Fee                                        25,000.00
+Anaesthesia Charges                                12,000.00
+Ultrasound Abdomen                                  3,500.00
+Laboratory Investigations                           8,500.00
+ECG                                                   800.00
+Medications & Consumables                          15,200.00
+Nursing Charges                                     4,000.00
+
+Total Charges: Rs. 201,000.00
+Insurance Covered: Rs. 150,000.00
+Co-pay (25%): Rs. 12,750.00
+Patient Responsibility: Rs. 51,000.00
+Amount Paid by Patient: Rs. 51,000.00
+
+ADJUDICATION STATUS:
+Status: Partially Approved
+Denial Code: N/A
+Remarks: Amount exceeding pre-authorized limit to be borne by patient
+
+Bill Date: 08/03/2024
+Submission Date: 10/03/2024

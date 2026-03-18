@@ -1,0 +1,54 @@
+LABORATORY REPORT
+
+Hospital: Metro Diagnostics Center
+Patient Name: Anita Verma
+Patient ID: LAB-2024-3321
+Age: 45 years    Gender: Female
+Specimen: Blood (Venous)
+Collection Date: 10/02/2024
+Report Date: 11/02/2024
+Referred By: Dr. Suresh Menon
+
+COMPLETE BLOOD COUNT (CBC):
+Hemoglobin: 10.8 g/dl                 Reference Range: 12.0 - 16.0    Flag: L
+WBC: 14200 /cumm                      Reference Range: 4000 - 11000   Flag: H
+RBC: 3.8 million/cumm                 Reference Range: 4.0 - 5.5      Flag: L
+Platelet: 180000 /cumm                Reference Range: 150000 - 400000
+Hematocrit: 33%                       Reference Range: 36 - 46        Flag: L
+
+LIVER FUNCTION TEST:
+Bilirubin (Total): 1.8 mg/dl          Reference Range: 0.2 - 1.2     Flag: H
+Bilirubin (Direct): 0.9 mg/dl         Reference Range: 0.0 - 0.4     Flag: H
+SGOT: 68 U/L                          Reference Range: 5 - 40        Flag: H
+SGPT: 74 U/L                          Reference Range: 5 - 40        Flag: H
+Alkaline Phosphatase: 145 U/L         Reference Range: 44 - 147
+Albumin: 3.2 g/dl                     Reference Range: 3.5 - 5.0     Flag: L
+Total Protein: 6.1 g/dl               Reference Range: 6.0 - 8.3
+
+RENAL FUNCTION TEST:
+Creatinine: 1.4 mg/dl                 Reference Range: 0.6 - 1.2     Flag: H
+Blood Urea: 52 mg/dl                  Reference Range: 15 - 45       Flag: H
+Uric Acid: 7.8 mg/dl                  Reference Range: 2.4 - 6.0     Flag: H
+Sodium: 134 meq/l                     Reference Range: 136 - 145     Flag: L
+Potassium: 5.1 meq/l                  Reference Range: 3.5 - 5.0     Flag: H
+
+LIPID PROFILE:
+Total Cholesterol: 268 mg/dl          Reference Range: < 200         Flag: H
+HDL Cholesterol: 38 mg/dl             Reference Range: > 40          Flag: L
+LDL Cholesterol: 178 mg/dl            Reference Range: < 130         Flag: H
+Triglycerides: 260 mg/dl              Reference Range: < 150         Flag: H
+
+BLOOD SUGAR:
+Blood Glucose (Fasting): 142 mg/dl    Reference Range: 70 - 110      Flag: H
+Blood Glucose (PP): 228 mg/dl         Reference Range: < 140         Flag: H
+HbA1c: 7.8%                           Reference Range: < 5.7         Flag: H
+
+INTERPRETATION:
+1. Anaemia - low hemoglobin with microcytic indices
+2. Leukocytosis - elevated WBC suggesting infection
+3. Deranged liver function - elevated transaminases and bilirubin
+4. Impaired renal function - elevated creatinine and urea
+5. Dyslipidemia - elevated cholesterol and triglycerides
+6. Uncontrolled diabetes - elevated fasting glucose and HbA1c
+
+Pathologist: Dr. Ramesh Gupta, MD (Pathology)
